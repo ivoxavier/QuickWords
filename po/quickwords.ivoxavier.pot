@@ -8,31 +8,425 @@ msgid ""
 msgstr ""
 "Project-Id-Version: quickwords.ivoxavier\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-02-14 12:38+0000\n"
+"POT-Creation-Date: 2026-12-06 22:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: ../qml/WordInputDialog.qml:32 quickwords.desktop.in.h:1
+#: ../qml/DecksPage.qml:43
+msgid "Decks"
+msgstr ""
+
+#: ../qml/DecksPage.qml:48 ../qml/DecksPage.qml:70 ../qml/DecksPage.qml:296
+msgid "New Deck"
+msgstr ""
+
+#: ../qml/DecksPage.qml:53
+msgid "Restore Starter Decks"
+msgstr ""
+
+#: ../qml/DecksPage.qml:57
+msgid "Restored %1 starter deck"
+msgid_plural "Restored %1 starter decks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/DecksPage.qml:59
+msgid "All starter decks are already present"
+msgstr ""
+
+#: ../qml/DecksPage.qml:74
+msgid "Deck name (e.g. Sports, Music)"
+msgstr ""
+
+#: ../qml/DecksPage.qml:87
+msgid "Create"
+msgstr ""
+
+#: ../qml/DecksPage.qml:98 ../qml/DecksPage.qml:138 ../qml/DecksPage.qml:163
+#: ../qml/WordsPage.qml:102
+msgid "Cancel"
+msgstr ""
+
+#: ../qml/DecksPage.qml:108
+msgid "Rename Deck"
+msgstr ""
+
+#: ../qml/DecksPage.qml:113
+msgid "Deck name"
+msgstr ""
+
+#: ../qml/DecksPage.qml:128
+msgid "Save"
+msgstr ""
+
+#: ../qml/DecksPage.qml:148
+msgid "Delete deck?"
+msgstr ""
+
+#: ../qml/DecksPage.qml:149
+msgid "Delete \"%1\" and its %2 word?"
+msgid_plural "Delete \"%1\" and its %2 words?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/DecksPage.qml:154 ../qml/DecksPage.qml:220 ../qml/WordsPage.qml:249
+msgid "Delete"
+msgstr ""
+
+#: ../qml/DecksPage.qml:239
+msgid "Rename"
+msgstr ""
+
+#: ../qml/DecksPage.qml:254 ../qml/WordsPage.qml:206
+msgid "%1 word"
+msgid_plural "%1 words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/Main.qml:92
+msgid "Animals"
+msgstr ""
+
+#: ../qml/Main.qml:94
+msgid "Elephant"
+msgstr ""
+
+#: ../qml/Main.qml:95
+msgid "Penguin"
+msgstr ""
+
+#: ../qml/Main.qml:96
+msgid "Kangaroo"
+msgstr ""
+
+#: ../qml/Main.qml:97
+msgid "Octopus"
+msgstr ""
+
+#: ../qml/Main.qml:98
+msgid "Chameleon"
+msgstr ""
+
+#: ../qml/Main.qml:99
+msgid "Dolphin"
+msgstr ""
+
+#: ../qml/Main.qml:100
+msgid "Flamingo"
+msgstr ""
+
+#: ../qml/Main.qml:101
+msgid "Hedgehog"
+msgstr ""
+
+#: ../qml/Main.qml:102
+msgid "Giraffe"
+msgstr ""
+
+#: ../qml/Main.qml:103
+msgid "Owl"
+msgstr ""
+
+#: ../qml/Main.qml:104
+msgid "Crocodile"
+msgstr ""
+
+#: ../qml/Main.qml:105
+msgid "Butterfly"
+msgstr ""
+
+#: ../qml/Main.qml:110
+msgid "Movies & Fantasy"
+msgstr ""
+
+#: ../qml/Main.qml:112
+msgid "Superhero"
+msgstr ""
+
+#: ../qml/Main.qml:113
+msgid "Time Travel"
+msgstr ""
+
+#: ../qml/Main.qml:114
+msgid "Pirate"
+msgstr ""
+
+#: ../qml/Main.qml:115
+msgid "Astronaut"
+msgstr ""
+
+#: ../qml/Main.qml:116
+msgid "Vampire"
+msgstr ""
+
+#: ../qml/Main.qml:117
+msgid "Detective"
+msgstr ""
+
+#: ../qml/Main.qml:118
+msgid "Dinosaur"
+msgstr ""
+
+#: ../qml/Main.qml:119
+msgid "Wizard"
+msgstr ""
+
+#: ../qml/Main.qml:120
+msgid "Zombie"
+msgstr ""
+
+#: ../qml/Main.qml:121
+msgid "Ninja"
+msgstr ""
+
+#: ../qml/Main.qml:122
+msgid "Robot"
+msgstr ""
+
+#: ../qml/Main.qml:123
+msgid "Alien"
+msgstr ""
+
+#: ../qml/Main.qml:128
+msgid "Charades"
+msgstr ""
+
+#: ../qml/Main.qml:130
+msgid "Swimming"
+msgstr ""
+
+#: ../qml/Main.qml:131
+msgid "Cooking"
+msgstr ""
+
+#: ../qml/Main.qml:132
+msgid "Surfing"
+msgstr ""
+
+#: ../qml/Main.qml:133
+msgid "Brushing Teeth"
+msgstr ""
+
+#: ../qml/Main.qml:134
+msgid "Driving"
+msgstr ""
+
+#: ../qml/Main.qml:135
+msgid "Dancing"
+msgstr ""
+
+#: ../qml/Main.qml:136
+msgid "Fishing"
+msgstr ""
+
+#: ../qml/Main.qml:137
+msgid "Skiing"
+msgstr ""
+
+#: ../qml/Main.qml:138
+msgid "Playing Guitar"
+msgstr ""
+
+#: ../qml/Main.qml:139
+msgid "Photography"
+msgstr ""
+
+#: ../qml/Main.qml:140
+msgid "Gardening"
+msgstr ""
+
+#: ../qml/Main.qml:141
+msgid "Climbing"
+msgstr ""
+
+#: ../qml/Main.qml:198 ../qml/Main.qml:220 ../qml/Main.qml:295
+msgid "My Words"
+msgstr ""
+
+#: ../qml/PlayPage.qml:217
+msgid "Time's up! Tap to play again"
+msgstr ""
+
+#: ../qml/PlayPage.qml:220
+msgid "Only 1 word in list"
+msgstr ""
+
+#: ../qml/PlayPage.qml:223
+msgid "Round complete! Tap to start a new round"
+msgstr ""
+
+#: ../qml/PlayPage.qml:226
+msgid "Paused — tap to spin again"
+msgstr ""
+
+#: ../qml/PlayPage.qml:226
+msgid "Tap anywhere to stop"
+msgstr ""
+
+#: ../qml/PlayPage.qml:228
+msgid "Hold to stop"
+msgstr ""
+
+#: ../qml/PlayPage.qml:228
+msgid "Release to spin again"
+msgstr ""
+
+#: ../qml/PlayPage.qml:299 ../qml/WordsPage.qml:330
+msgid "Play"
+msgstr ""
+
+#: ../qml/PlayPage.qml:304 ../qml/SettingsDialog.qml:24 ../qml/WordsPage.qml:71
+msgid "Settings"
+msgstr ""
+
+#: ../qml/PlayPage.qml:312
+msgid "New Round"
+msgstr ""
+
+#: ../qml/PlayPage.qml:393
+msgid "Time's up!"
+msgstr ""
+
+#: ../qml/PlayPage.qml:394
+msgid "Ready"
+msgstr ""
+
+#: ../qml/PlayPage.qml:394
+msgid "Running"
+msgstr ""
+
+#: ../qml/PlayPage.qml:488
+msgid "All %1 words drawn"
+msgstr ""
+
+#: ../qml/PlayPage.qml:489
+msgid "%1 / %2 remaining"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:36
+msgid "Tap to stop/spin"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:43
+msgid "Off: hold screen to pause"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:66
+msgid "No repeats per round"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:73
+msgid "Eliminate each word after it is drawn"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:91
+msgid "Spin speed"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:101
+msgid "Fast"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:108
+msgid "Medium"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:115
+msgid "Slow"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:127
+msgid "Round timer"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:137
+msgid "Off"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:144
+msgid "30s"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:151
+msgid "60s"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:158
+msgid "90s"
+msgstr ""
+
+#: ../qml/SettingsDialog.qml:166
+msgid "Done"
+msgstr ""
+
+#: ../qml/WordsPage.qml:38
+msgid "Added %1, skipped %2 duplicate"
+msgid_plural "Added %1, skipped %2 duplicates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/WordsPage.qml:45
+msgid "Added %1 word"
+msgid_plural "Added %1 words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/WordsPage.qml:51
+msgid "Word already in list"
+msgid_plural "Words already in list"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/WordsPage.qml:66 quickwords.desktop.in.h:1
 msgid "QuickWords"
 msgstr ""
 
-#: ../qml/WordInputDialog.qml:35
-msgid "Add a Word, each time"
+#: ../qml/WordsPage.qml:76 ../qml/WordsPage.qml:93
+msgid "Clear All"
 msgstr ""
 
-#: ../qml/WordInputDialog.qml:57
-msgid "Reset Words"
+#: ../qml/WordsPage.qml:87
+msgid "Clear all words?"
 msgstr ""
 
-#: ../qml/WordInputDialog.qml:65
+#: ../qml/WordsPage.qml:88
+msgid "This will remove %1 word from \"%2\"."
+msgid_plural "This will remove all %1 words from \"%2\"."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/WordsPage.qml:163
+msgid "%1 saved deck — tap to switch"
+msgid_plural "%1 saved decks — tap to switch"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../qml/WordsPage.qml:184
+msgid "Add a word (or comma-separated)"
+msgstr ""
+
+#: ../qml/WordsPage.qml:194
 msgid "Add"
 msgstr ""
 
-#: ../qml/WordInputDialog.qml:74
-msgid "Play"
+#: ../qml/WordsPage.qml:296
+msgid "No words in this deck"
+msgstr ""
+
+#: ../qml/WordsPage.qml:305
+msgid "Add words above or pick a ready-to-play deck to start."
+msgstr ""
+
+#: ../qml/WordsPage.qml:311
+msgid "Browse Decks"
+msgstr ""
+
+#: ../qml/WordsPage.qml:324
+msgid "Tip: add at least 2 words for random draws."
 msgstr ""

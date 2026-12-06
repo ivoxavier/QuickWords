@@ -1,6 +1,6 @@
 {
     "name": "quickwords.ivoxavier",
-    "description": "QuickWords is a game where you input words and theiy are showned randomly. Great for games with other people",
+    "description": "QuickWords is a party game where you add words and draw them randomly. Great for playing with friends.",
     "architecture": "@CLICK_ARCH@",
     "title": "QuickWords",
     "hooks": {
@@ -9,7 +9,7 @@
             "desktop":  "quickwords.desktop"
         }
     },
-    "version": "0.1.1",
+    "version": "3.0.0",
     "maintainer": "Ivo Xavier <ivofernandes12@gmail.com>",
     "framework" : "@CLICK_FRAMEWORK@"
 }

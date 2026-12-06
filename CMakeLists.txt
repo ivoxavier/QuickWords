@@ -1,23 +1,5 @@
 cmake_minimum_required(VERSION 3.0.0)
-project(playme C CXX)
-
-set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
-
-find_package(Qt5Core)
-find_package(Qt5Qml)
-find_package(Qt5Quick)
-
-# Automatically create moc files
-set(CMAKE_AUTOMOC ON)
-
-# Components PATH
-execute_process(
-    COMMAND dpkg-architecture -qDEB_HOST_MULTIARCH
-    OUTPUT_VARIABLE ARCH_TRIPLET
-    OUTPUT_STRIP_TRAILING_WHITESPACE
-)
-
-set(QT_IMPORTS_DIR "lib/${ARCH_TRIPLET}")
+project(quickwords NONE)
 
 set(PROJECT_NAME "quickwords")
 set(FULL_PROJECT_NAME "quickwords.ivoxavier")
@@ -25,16 +7,18 @@ set(CMAKE_INSTALL_PREFIX /)
 set(DATA_DIR /)
 set(DESKTOP_FILE_NAME ${PROJECT_NAME}.desktop)
 
-# This command figures out the target architecture for use in the manifest file
-# Either via the environment variable ARCH (set by Clickable) or dpkg
+# Target architecture for the manifest file
 if(DEFINED ENV{ARCH})
     set(CLICK_ARCH "$ENV{ARCH}")
 else()
-    execute_process(
-        COMMAND dpkg-architecture -qDEB_HOST_ARCH
-        OUTPUT_VARIABLE CLICK_ARCH
-        OUTPUT_STRIP_TRAILING_WHITESPACE
-    )
+    set(CLICK_ARCH "all")
+endif()
+
+# Target framework for the manifest file
+if(DEFINED ENV{CLICK_FRAMEWORK})
+    set(CLICK_FRAMEWORK "$ENV{CLICK_FRAMEWORK}")
+else()
+    set(CLICK_FRAMEWORK "ubuntu-touch-24.04-1.x")
 endif()
 
 configure_file(manifest.json.in ${CMAKE_CURRENT_BINARY_DIR}/manifest.json)
